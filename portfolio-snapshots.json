@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-10T22:48:34.218Z",
+  "generatedAt": "2026-12-12T09:37:05.317Z",
   "projects": {
     "adofai": {
       "repository": "hoonex/adofai",
@@ -32,11 +32,11 @@
     "daily-tech": {
       "repository": "hoonex/daily-tech-magazine",
       "ref": "main",
-      "sha": "8f5584a38543a3a0b67e8b4b992fe92e8f984c58",
-      "shortSha": "8f5584a",
-      "date": "2026-12-10T22:05:18Z",
-      "message": "render: carousel 2026-12-11",
-      "url": "https://github.com/hoonex/daily-tech-magazine/commit/8f5584a38543a3a0b67e8b4b992fe92e8f984c58"
+      "sha": "76f11851bc37c894713f4d3d1eb5f63f680a2c7f",
+      "shortSha": "76f1185",
+      "date": "2026-12-11T22:06:37Z",
+      "message": "render: carousel 2026-12-12",
+      "url": "https://github.com/hoonex/daily-tech-magazine/commit/76f11851bc37c894713f4d3d1eb5f63f680a2c7f"
     },
     "esp32-car": {
       "repository": "hoonex/esp32-car",
